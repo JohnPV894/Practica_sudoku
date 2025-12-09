@@ -1,0 +1,28 @@
+# Archivos y directorios de Android Studio/IntelliJ
+*.iml
+.gradle
+/local.properties
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Archivos de .idea/Configuración de IDE
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+**/.idea/tasks.xml
+**/.idea/dictionaries
+
+# Archivos Generados/Temporales
+*.apk
+*.aab
+*.log
+**/build/
+**/bin/
+
